@@ -1,11 +1,11 @@
-# Inter.ai downloads
+# Crakio downloads
 
-Installers for [Inter.ai](https://inter-ai-website-nine.vercel.app), the interview practice partner that talks back.
+Installers for [Crakio](https://crakio.com), an interview practice app for Windows. Crakio was previously called Inter.ai.
 
-Download from the website: https://inter-ai-website-nine.vercel.app/download
+Download from the website: https://crakio.com/download
 
 This repository only holds release files (installers and checksums). It does not contain the source code.
-Each release lists its files under **Releases**, with a SHA-256 checksum next to every installer.
+Each release lists its files under **Releases**.
 
 An activation key (sold on the website) is needed to use the app after installing it.
 
